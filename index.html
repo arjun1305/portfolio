@@ -417,7 +417,7 @@ var APPS = [
 
 document.getElementById("proj").innerHTML = APPS.map(function(a){
  return '<article class="card p reveal'+(a.feat?' feat-card':'')+'" style="--d:'+(a.feat?0:1)+'">'+
-  (a.feat?'<span class="badge">Featured</span>':'')+
+  
   '<div class="tile" style="--h:'+a.h+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[a.n]+'</svg></div>'+
   '<div><div class="tag">'+a.t+'</div><h3>'+a.n+'</h3>'+(a.feat?'':'')+'<p>'+a.d+'</p></div>'+
   '<a class="go" href="'+a.u+'" rel="noopener" aria-label="View '+a.n+' on the App Store">View on App Store <span>→</span></a>'+
